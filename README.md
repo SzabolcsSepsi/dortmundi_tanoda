@@ -1,2 +1,2 @@
 # dortmundi_tanoda
-digitális magyar történelmi tananyag külföldön élő magyar gyerekeknek
+digitális tananyag  magyar történelmről külföldön élő gyerekeknek
